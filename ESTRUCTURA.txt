@@ -1,0 +1,188 @@
+================================================================================
+ESTRUCTURA DEL PROYECTO - DESPLIEGUE EN RENDER
+================================================================================
+
+proyecto-cloud-estatico/
+│
+├── 📄 index.html                    # Página principal del sitio
+├── 📄 404.html                      # Página de error personalizada
+│
+├── 📁 css/                          # Estilos CSS
+│   ├── style.css                    # Estilos de la página principal
+│   └── 404.css                      # Estilos de la página de error
+│
+├── 📁 js/                           # JavaScript
+│   └── main.js                      # Script principal (fecha actual)
+│
+├── 📁 images/                       # Imágenes del proyecto
+│   ├── cloud-infrastructure.jpg     # Imagen principal (✅ INCLUIDA)
+│   └── README.md                    # Instrucciones para imágenes
+│
+├── 📄 README.md                     # Documentación principal del proyecto
+├── 📄 GUIA-DESPLIEGUE.md           # Guía completa de despliegue en Render
+├── 📄 ESTRUCTURA.txt                # Este archivo (mapa del proyecto)
+└── 📄 .gitignore                    # Archivos ignorados por Git
+
+================================================================================
+ARCHIVOS PRINCIPALES
+================================================================================
+
+HTML (2 archivos):
+✅ index.html        - Sitio web principal con información del proyecto cloud
+✅ 404.html          - Página de error con diseño personalizado y animaciones
+
+CSS (2 archivos):
+✅ css/style.css     - Diseño moderno con gradientes morados y tarjetas
+✅ css/404.css       - Página de error animada con efectos visuales
+
+JavaScript (1 archivo):
+✅ js/main.js        - Muestra la fecha actual en el footer del sitio
+
+Imágenes (1 archivo):
+✅ images/cloud-infrastructure.jpg - Imagen principal (421 KB, incluida)
+
+Configuración:
+✅ .gitignore        - Archivos que Git debe ignorar
+
+================================================================================
+DOCUMENTACIÓN
+================================================================================
+
+📖 README.md              - Información general y guía rápida de Render
+📖 GUIA-DESPLIEGUE.md     - Instrucciones completas paso a paso para Render
+📖 images/README.md       - Información sobre imágenes
+📖 ESTRUCTURA.txt         - Este archivo (mapa del proyecto)
+
+================================================================================
+CARACTERÍSTICAS DEL DISEÑO
+================================================================================
+
+✨ Diseño moderno con gradientes morados (#667eea → #764ba2)
+✨ Completamente responsive (móvil/tablet/desktop)
+✨ Página 404 personalizada con animaciones CSS
+✨ Separación de archivos por tipo (HTML, CSS, JS)
+✨ HTTPS automático al desplegar en Render
+✨ Optimizado para CDN y carga rápida
+✨ Código limpio y organizado profesionalmente
+
+================================================================================
+DESPLIEGUE EN RENDER
+================================================================================
+
+Plataforma: Render (https://render.com)
+Tipo: Static Site (PaaS)
+Configuración:
+  - Build Command: (vacío)
+  - Publish Directory: .
+  - Auto-Deploy: Yes
+
+Características de Render:
+✅ Deploy automático desde GitHub
+✅ HTTPS gratuito (Let's Encrypt)
+✅ CDN global (CloudFlare)
+✅ Región: us-west (Oregon, USA)
+✅ Sin gestión de servidores
+
+Tiempo de despliegue: 10-30 minutos (primera vez)
+
+================================================================================
+ESTRUCTURA TÉCNICA
+================================================================================
+
+Lenguajes utilizados:
+- HTML5          (2 archivos)
+- CSS3           (2 archivos)
+- JavaScript     (1 archivo)
+
+Tecnologías:
+- Diseño responsive con CSS Grid y Flexbox
+- Animaciones CSS (@keyframes)
+- DOM manipulation con JavaScript
+- Gradientes lineales CSS
+- Box shadows y backdrop filters
+
+Compatibilidad:
+✅ Navegadores modernos (Chrome, Firefox, Safari, Edge)
+✅ Dispositivos móviles y tablets
+✅ Accesibilidad básica implementada
+
+================================================================================
+PASOS PARA DESPLEGAR
+================================================================================
+
+1. Subir proyecto a GitHub
+   └─ GitHub Desktop o manualmente
+
+2. Registrarse en Render
+   └─ render.com (gratis)
+
+3. Conectar repositorio
+   └─ Autorizar acceso de Render a GitHub
+
+4. Configurar Static Site
+   └─ Build Command: vacío
+   └─ Publish Directory: .
+
+5. Deploy
+   └─ Automático, tarda 1-3 minutos
+
+6. Verificar sitio
+   └─ URL: https://tu-proyecto.onrender.com
+
+Ver GUIA-DESPLIEGUE.md para instrucciones detalladas.
+
+================================================================================
+CONCEPTOS APRENDIDOS
+================================================================================
+
+☁️  PaaS (Platform as a Service)
+    - No gestión de servidores
+    - Deploy automático
+    - Escalabilidad automática
+
+🌐  CDN (Content Delivery Network)
+    - Distribución global de contenido
+    - Reducción de latencia
+    - Mejora de rendimiento
+
+🔒  HTTPS y SSL
+    - Certificado automático (Let's Encrypt)
+    - Conexiones seguras
+    - Renovación automática
+
+📍  Regiones Cloud
+    - us-west (Oregon) para hosting
+    - Global para CDN
+    - Disponibilidad 99.9%
+
+================================================================================
+INFORMACIÓN DEL PROYECTO
+================================================================================
+
+Curso: Computación en la Nube
+Tema: Despliegue y Gestión de Activos en la Nube (Modelo PaaS)
+Plataforma: Render
+Objetivo: Comprender regiones, disponibilidad, latencia y seguridad
+
+Conceptos cubiertos:
+✓ PaaS vs IaaS
+✓ Regiones y disponibilidad
+✓ CDN y latencia
+✓ HTTPS y seguridad
+✓ Deploy continuo
+✓ Static site hosting
+
+================================================================================
+LISTO PARA DESPLEGAR
+================================================================================
+
+✅ Todos los archivos incluidos
+✅ Estructura organizada
+✅ Imagen principal incluida (421 KB)
+✅ Código optimizado y limpio
+✅ Documentación completa
+✅ .gitignore configurado
+
+Próximo paso: Abre GUIA-DESPLIEGUE.md y sigue los pasos
+
+================================================================================
